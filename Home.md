@@ -1,14 +1,23 @@
-# Dify DSL Generator Agent Design Document
+# Dify Template Generator Wiki
 
-## 1. プロジェクト概要
+## 🚀 プロジェクト概要
 
-### 1.1 ミッション
-自然言語からDify DSLファイルを生成・検証するAgentを作成し、誰でも簡単にDifyワークフローを構築できるようにする。
+Dify Template Generatorは、自然言語からDify DSLファイルを自動生成するAIエージェントです。技術的な知識がなくても、誰でも簡単に高品質なAIワークフローを構築できることを目指しています。
 
-### 1.2 コアバリュー
+## 📚 ドキュメント
+
+### 設計ドキュメント
+- [要件定義書](./Requirements.md) - プロジェクトの目的、機能要件、非機能要件
+- [アーキテクチャ設計書](./Architecture.md) - システム構成、コンポーネント設計、技術スタック
+- [ツールインターフェース仕様書](./Tool-Interfaces.md) - 各ツールの入出力仕様、エラー処理
+- [実装ガイドライン](./Implementation-Guidelines.md) - コーディング標準、テスト、セキュリティ
+
+### コアバリュー
 - **Simplicity**: 複雑なDSL仕様を意識させない
 - **Reliability**: 生成されたDSLは必ず動作する
 - **Intelligence**: ユーザーの意図を正確に理解する
+- **Security**: エンタープライズレベルのセキュリティ
+- **Performance**: 高速でスケーラブルな処理
 
 ## 2. Agent アーキテクチャ
 

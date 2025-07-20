@@ -7,10 +7,10 @@ Dify Template Generatorは、自然言語からDify DSLファイルを自動生�
 ## 📚 ドキュメント
 
 ### 設計ドキュメント
-- [要件定義書](./Requirements.md) - プロジェクトの目的、機能要件、非機能要件
-- [アーキテクチャ設計書](./Architecture.md) - システム構成、コンポーネント設計、技術スタック
-- [ツールインターフェース仕様書](./Tool-Interfaces.md) - 各ツールの入出力仕様、エラー処理
-- [実装ガイドライン](./Implementation-Guidelines.md) - コーディング標準、テスト、セキュリティ
+- [要件定義書](./Requirements) - プロジェクトの目的、機能要件、非機能要件
+- [アーキテクチャ設計書](./Architecture) - システム構成、コンポーネント設計、技術スタック
+- [ツールインターフェース仕様書](./Tool-Interfaces) - 各ツールの入出力仕様、エラー処理
+- [実装ガイドライン](./Implementation-Guidelines) - コーディング標準、テスト、セキュリティ
 
 ### コアバリュー
 - **Simplicity**: 複雑なDSL仕様を意識させない
